@@ -272,9 +272,9 @@ SET timer to restart (start time is set again next frame)
 void Game_Resume_Init(void)
 {
     if (level_selected <= level_3)//Only Play Level Music for Levels 1-3
-    {
         PlaylevelMusicP1();
-    }
+    else if(level_selected == boss_level)
+        PlayBossMusicP2();//Play Boss Music for Levels 4
     Font = CP_Font_Load("Assets/Exo2-Regular.ttf");
     color_create();
     LoadLevelImages();

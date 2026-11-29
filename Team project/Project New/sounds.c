@@ -28,16 +28,10 @@ CP_Sound gameOverSound;
 CP_Sound winSound;
 CP_Sound loseSound;
 
-/*****Menu Sounds*****/
-CP_Sound buttonClickSound;
-CP_Sound buttonHoverSound;
-
 
 /*****Boss Music & Enemy Sounds*****/
 CP_Sound bossMusicBGP1;
 CP_Sound bossMusicBGP2;
-CP_Sound bossAttackSound;
-CP_Sound bossRoarSound;
 CP_Sound enemy_Shoot;
 
 
@@ -116,6 +110,9 @@ void PlayBossMusicP1(int* PlayOnce) {
 	}
 }
 
+void PlayBossMusicP2(void) {
+	CP_Sound_PlayAdvanced(bossMusicBGP2, 0.4f, 1.0f, 1, CP_SOUND_GROUP_5);
+}
 
 
 

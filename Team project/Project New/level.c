@@ -980,6 +980,8 @@ void level_4th(void) {
 		level_selected = boss_level;
 		// Reset current level score and bonus flags for Boss Level
 		level_score_reset();
+		CP_Sound_StopGroup(CP_SOUND_GROUP_5);//Stop Boss Menu Music
+		PlayBossMusicP2();
 		CP_Engine_SetNextGameState(Elevator_Init, Game_Update, Elevator_Exit);    // Move to boss lvl after lvl 4
 	}
 }

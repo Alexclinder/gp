@@ -17,6 +17,7 @@
 #include "npc_mechanics.h"
 #include "screen_seq.h"
 #include "Images.h"
+#include "sounds.h"
 #include "demonBoss.h"
 
 
@@ -520,6 +521,9 @@ void Elevator_Update(void)
     {
         // Level 4 & Boss Level are integrated, so whatever score in level 4 is carried over to boss level.
         score_complete_level();
+        CP_Sound_StopGroup(CP_SOUND_GROUP_5);//Stop Boss Menu Music
+        CP_Sound_PlayAdvanced(winSound, 0.1f, 1.0f, 0, CP_SOUND_GROUP_4);
+        
         CP_Engine_SetNextGameState(Screen_Init, Leaderboard_Screen, Screen_Exit);
         return;
     }

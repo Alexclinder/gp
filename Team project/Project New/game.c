@@ -53,9 +53,9 @@ void Game_Init(void)
 	onGround = 0;
 	TimeSet = 0;
 	if (level_selected <= level_3)//Only Play Level Music for Levels 1-3
-	{
 		PlaylevelMusicP1();
-	}
+	else if (level_selected == boss_level)
+		PlayBossMusicP2();//Play Boss Music
 }
 
 /*
@@ -193,6 +193,11 @@ void Game_Update(void)
 		// Check for collision then end game if hit
 		if (NPC_CheckPlayerCollision() == 1)
 		{
+			dropping = 0;
+			carry_timer = 0.0f;
+			isCarrying = 0;
+			player_action = 1;
+			heldObject = -1;
 			score_abandoned_level();
 			NPC_UpdateProjectiles(0);
 			CP_Engine_SetNextGameState(Screen_Init, Lose_Screen, Screen_Exit);
