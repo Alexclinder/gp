@@ -62,7 +62,7 @@ void PlayMainMenu(int *PlayOnce);//Main Menu
 void PauseMenuMusic(int* PlayOnce);//Pause Menu
 void PlayWinSound(int* PlayOnce);//Win Menu Sound
 void PlayLoseSound(int* PlayOnce);//Lose Menu Sound
-void PlaylevelMusicP2(void);
+void PlaylevelMusicP1(void);
 void PlayBossMusicP1(int* PlayOnce);//Boss Music Part 1
 void PlayBossMusicP2(void);
 void StopMusic(int* PlayOnce);
