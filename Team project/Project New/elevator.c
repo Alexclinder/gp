@@ -19,6 +19,7 @@
 #include "Images.h"
 #include "sounds.h"
 #include "demonBoss.h"
+#include "scoring.h"
 
 
 #define PLAT_H      24.0f
